@@ -1,5 +1,5 @@
 ### Config
- - CPU: Intel Xeon E5-1650 v3 @ 3.50GHz  6 core (12 vCPU)
+ - CPU: Intel Xeon E5-1650 v3 @ 3.50GHz  6 cores (12 vCPU)
  - RAM: 64 Gb (max used around 1-2 Gb)
  - Workers count: 12
  - GOMAXPROCS: 1
