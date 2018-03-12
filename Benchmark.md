@@ -1,4 +1,4 @@
-##### Config
+### Config
  - CPU: Intel Xeon E5-1650 v3 @ 3.50GHz  6 core (12 vCPU)
  - RAM: 64 Gb (max used around 1-2 Gb)
  - Workers count: 12
@@ -7,7 +7,7 @@
  - X-RESIZE-COMPRESSION: 6
  - X-RESIZE-SCHEME: https
 
-##### Results
+### Results
 
 | File                                                                     | Type | Input Res | Input size | Output Res | Output size | RPS | AVG request time, ms |
 |--------------------------------------------------------------------------|------|-----------|------------|------------|-------------|-----|----------------------|
